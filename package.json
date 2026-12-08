@@ -37,7 +37,7 @@
     }
   },
   "devDependencies": {
-    "@shopify/shopify-api": "^15.1.1",
+    "@shopify/shopify-api": "^15.1.4",
     "@shopify/shopify-app-session-storage": "^7.0.3",
     "@types/bun": "latest",
     "release-it": "^21.1.3",
